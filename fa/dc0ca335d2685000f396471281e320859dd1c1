@@ -1,0 +1,37 @@
+worker/src/main/java/org/apache/celeborn/service/deploy/worker/storage/PartitionFilesSorter.java
+  s_9350796b446834::t_19c098f9a99dde 432,434
+  s_9350796b446834::t_e531e45dbd288c 129,455,484-487
+  s_9350796b446834::t_8d40d28289e395 435-447
+worker/src/test/java/org/apache/celeborn/service/deploy/worker/storage/local/DiskPartitionFilesSorterSuiteJ.java
+  s_9350796b446834::t_4bc07387152424 198-200,204-206
+  s_9350796b446834::t_ccb51267910894 185-187,191-197,201-203,207-220
+  s_9350796b446834::t_82947dff8e0282 188-190
+  s_9350796b446834::t_b3e1cabe814666 184
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/storage/StorageManager.scala
+  s_9350796b446834::t_04afc7df8ceef4 319,371-375
+  s_9350796b446834::t_4bc07387152424 378-388,755-763
+  s_9350796b446834::t_31bcf92b080bbd 753-754,890-892
+  s_9350796b446834::t_54eab8caa31859 287,307,335,350,376-377,617,621-622,655-656,1097
+  s_9350796b446834::t_19c098f9a99dde 339,359-360
+  s_9350796b446834::t_3c237ef049c7d0 340-349,351-356
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/storage/StorageManagerSuite.scala
+  s_9350796b446834::t_6fb236c6e498cd 52-115,164-167,171-196
+  s_9350796b446834::t_c66de23e89b69d 116-163
+  s_9350796b446834::t_82947dff8e0282 168-170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fadc0ca335d2685000f396471281e320859dd1c1",
+  "prompts": {},
+  "sessions": {
+    "s_9350796b446834": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019e640f-919e-7921-b65c-411acc7b2bdc",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "TheodoreLx <1548069580@qq.com>"
+    }
+  }
+}
