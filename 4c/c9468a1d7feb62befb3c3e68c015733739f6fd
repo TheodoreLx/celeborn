@@ -1,0 +1,33 @@
+common/src/main/java/org/apache/celeborn/common/network/protocol/MessageEncoder.java
+  s_1cb85ace498f0e::t_22e85e4b7a778c 25,49-53
+  s_1cb85ace498f0e::t_12fddb67dde1be 54
+common/src/test/java/org/apache/celeborn/common/network/TransportClientPushSuiteJ.java
+  s_1cb85ace498f0e::t_1f1314d82880cb 1-125
+common/src/main/java/org/apache/celeborn/common/network/protocol/SslMessageEncoder.java
+  s_1cb85ace498f0e::t_22e85e4b7a778c 25,43-47
+  s_1cb85ace498f0e::t_7d32d7ca553abd 48
+common/src/main/java/org/apache/celeborn/common/network/client/TransportClient.java
+  s_1cb85ace498f0e::t_22e85e4b7a778c 41,228-229,247-248
+common/src/main/java/org/apache/celeborn/common/network/protocol/OutboundPush.java
+  s_1cb85ace498f0e::t_22e85e4b7a778c 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4cc9468a1d7feb62befb3c3e68c015733739f6fd",
+  "prompts": {},
+  "sessions": {
+    "s_1cb85ace498f0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25aa2-8dd8-71d0-9c59-a91f36cc609e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "TheodoreLx <1548069580@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1f1314d82880cb": 2,
+    "t_22e85e4b7a778c": 2
+  }
+}
