@@ -1,15 +1,13 @@
-common/src/main/java/org/apache/celeborn/common/network/protocol/MessageEncoder.java
-  s_1cb85ace498f0e::t_22e85e4b7a778c 25,49-53
-  s_1cb85ace498f0e::t_12fddb67dde1be 54
-common/src/test/java/org/apache/celeborn/common/network/TransportClientPushSuiteJ.java
-  s_1cb85ace498f0e::t_1f1314d82880cb 1-125
-common/src/main/java/org/apache/celeborn/common/network/protocol/SslMessageEncoder.java
-  s_1cb85ace498f0e::t_22e85e4b7a778c 25,43-47
-  s_1cb85ace498f0e::t_7d32d7ca553abd 48
 common/src/main/java/org/apache/celeborn/common/network/client/TransportClient.java
-  s_1cb85ace498f0e::t_22e85e4b7a778c 41,228-229,247-248
+  s_1cb85ace498f0e::t_a71a3c2dc1e8ea 41,228-229,247-248
+common/src/main/java/org/apache/celeborn/common/network/protocol/MessageEncoder.java
+  s_1cb85ace498f0e::t_efaefaf61ad5c1 25,49-54
 common/src/main/java/org/apache/celeborn/common/network/protocol/OutboundPush.java
-  s_1cb85ace498f0e::t_22e85e4b7a778c 1-53
+  s_1cb85ace498f0e::t_e862f0cff1a2a3 1-53
+common/src/main/java/org/apache/celeborn/common/network/protocol/SslMessageEncoder.java
+  s_1cb85ace498f0e::t_27b79d8a0384e8 25,43-48
+common/src/test/java/org/apache/celeborn/common/network/TransportClientPushSuiteJ.java
+  s_1cb85ace498f0e::t_65f8021b71c5d0 1-125
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -25,9 +23,5 @@ common/src/main/java/org/apache/celeborn/common/network/protocol/OutboundPush.ja
       },
       "human_author": "TheodoreLx <1548069580@qq.com>"
     }
-  },
-  "trace_turns": {
-    "t_1f1314d82880cb": 2,
-    "t_22e85e4b7a778c": 2
   }
 }
