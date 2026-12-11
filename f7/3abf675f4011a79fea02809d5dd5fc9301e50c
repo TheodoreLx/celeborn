@@ -1,0 +1,21 @@
+worker/src/test/java/org/apache/celeborn/service/deploy/worker/storage/local/DiskPartitionFilesSorterSuiteJ.java
+  s_9350796b446834::t_ccb51267910894 191,229
+  s_9350796b446834::t_9f7b6a6ccf3db3 226-228
+  s_9350796b446834::t_335921a7b9c69d 230-232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f73abf675f4011a79fea02809d5dd5fc9301e50c",
+  "prompts": {},
+  "sessions": {
+    "s_9350796b446834": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019e640f-919e-7921-b65c-411acc7b2bdc",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "TheodoreLx <1548069580@qq.com>"
+    }
+  }
+}
