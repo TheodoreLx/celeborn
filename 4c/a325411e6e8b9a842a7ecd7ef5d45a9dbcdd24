@@ -1,0 +1,22 @@
+common/src/test/java/org/apache/celeborn/common/network/TransportClientPushSuiteJ.java
+  s_1cb85ace498f0e::t_d808c992ce9fed 23-26,28,32,34-37,40-41,50,57,71-86,89,97-110,114-115,119-120,123-130,137-155,157-160,162-170,172-182,184,186-225
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4ca325411e6e8b9a842a7ecd7ef5d45a9dbcdd24",
+  "prompts": {},
+  "sessions": {
+    "s_1cb85ace498f0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25aa2-8dd8-71d0-9c59-a91f36cc609e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "TheodoreLx <1548069580@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d808c992ce9fed": 9
+  }
+}
