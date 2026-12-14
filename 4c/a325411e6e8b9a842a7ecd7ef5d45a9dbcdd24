@@ -1,5 +1,5 @@
 common/src/test/java/org/apache/celeborn/common/network/TransportClientPushSuiteJ.java
-  s_1cb85ace498f0e::t_d808c992ce9fed 23-26,28,32,34-37,40-41,50,57,71-86,89,97-110,114-115,119-120,123-130,137-155,157-160,162-170,172-182,184,186-225
+  s_1cb85ace498f0e::t_80edd481d2886d 23-26,28,32,34-37,40-41,50,57,71-86,89,97-110,114-115,119-120,123-130,137-155,157-160,162-170,172-182,184,186-225
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -15,8 +15,5 @@ common/src/test/java/org/apache/celeborn/common/network/TransportClientPushSuite
       },
       "human_author": "TheodoreLx <1548069580@qq.com>"
     }
-  },
-  "trace_turns": {
-    "t_d808c992ce9fed": 9
   }
 }
