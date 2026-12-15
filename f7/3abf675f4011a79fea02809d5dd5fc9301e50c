@@ -1,11 +1,11 @@
 worker/src/test/java/org/apache/celeborn/service/deploy/worker/storage/local/DiskPartitionFilesSorterSuiteJ.java
   s_9350796b446834::t_ccb51267910894 191,229
-  s_9350796b446834::t_fa1d7e81eb49e0 226-228
-  s_9350796b446834::t_b74ec1cd5d0d62 230-232
+  s_9350796b446834::t_bb641b1391b4c6 226-228
+  s_9350796b446834::t_a5ab7db86ed1a2 230-232
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "f73abf675f4011a79fea02809d5dd5fc9301e50c",
   "prompts": {},
   "sessions": {
