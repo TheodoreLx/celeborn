@@ -1,9 +1,9 @@
 common/src/test/java/org/apache/celeborn/common/network/TransportClientPushSuiteJ.java
-  s_1cb85ace498f0e::t_80edd481d2886d 23-26,28,32,34-37,40-41,50,57,71-86,89,97-110,114-115,119-120,123-130,137-155,157-160,162-170,172-182,184,186-225
+  s_1cb85ace498f0e::t_c852ac56e80f06 23-26,28,32,34-37,40-41,50,57,71-86,89,97-110,114-115,119-120,123-130,137-155,157-160,162-170,172-182,184,186-225
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "4ca325411e6e8b9a842a7ecd7ef5d45a9dbcdd24",
   "prompts": {},
   "sessions": {
