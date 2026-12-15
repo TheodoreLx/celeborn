@@ -1,17 +1,17 @@
 common/src/main/java/org/apache/celeborn/common/network/client/TransportClient.java
-  s_1cb85ace498f0e::t_3d45b5d353b809 41,228-229,247-248
+  s_1cb85ace498f0e::t_8fd2fcbc21a36f 41,228-229,247-248
 common/src/main/java/org/apache/celeborn/common/network/protocol/MessageEncoder.java
-  s_1cb85ace498f0e::t_90ca68e5e7abf2 25,49-54
+  s_1cb85ace498f0e::t_110f801f6f019b 25,49-54
 common/src/main/java/org/apache/celeborn/common/network/protocol/OutboundPush.java
-  s_1cb85ace498f0e::t_3cfc33f17248c7 1-53
+  s_1cb85ace498f0e::t_7a869267fdec87 1-53
 common/src/main/java/org/apache/celeborn/common/network/protocol/SslMessageEncoder.java
-  s_1cb85ace498f0e::t_08e5badd2c91cd 25,43-48
+  s_1cb85ace498f0e::t_7614586a2f4eff 25,43-48
 common/src/test/java/org/apache/celeborn/common/network/TransportClientPushSuiteJ.java
-  s_1cb85ace498f0e::t_5627700eb1da1d 1-125
+  s_1cb85ace498f0e::t_25645ab681087e 1-125
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "4cc9468a1d7feb62befb3c3e68c015733739f6fd",
   "prompts": {},
   "sessions": {
