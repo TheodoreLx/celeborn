@@ -1,7 +1,7 @@
 worker/src/test/java/org/apache/celeborn/service/deploy/worker/storage/local/DiskPartitionFilesSorterSuiteJ.java
   s_9350796b446834::t_ccb51267910894 191,229
-  s_9350796b446834::t_cbe172e8da79a4 226-228
-  s_9350796b446834::t_798df56d7e7d42 230-232
+  s_9350796b446834::t_bda0afee62abf8 226-228
+  s_9350796b446834::t_37d3e3610ac76a 230-232
 ---
 {
   "schema_version": "authorship/3.0.0",
