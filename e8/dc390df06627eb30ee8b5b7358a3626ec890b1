@@ -1,0 +1,21 @@
+client/src/test/java/org/apache/celeborn/client/ShuffleClientSuiteJ.java
+  s_2a24ff39fd43c6::t_7989ea53e43d50 37,61,74,89,454-473,487,491-495,499,501-503,505-509,511-526,528-534,536-584,587,595-678,681,689-690,748-749,760-761,763-767,920-927,949-950,1115-1117
+client/src/test/java/org/apache/celeborn/client/write/DataPushQueueSuiteJ.java
+  s_2a24ff39fd43c6::t_c993f42999d899 302-343
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e8dc390df06627eb30ee8b5b7358a3626ec890b1",
+  "prompts": {},
+  "sessions": {
+    "s_2a24ff39fd43c6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a236d5-9f35-7020-be16-f5a060b07a10",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "TheodoreLx <1548069580@qq.com>"
+    }
+  }
+}

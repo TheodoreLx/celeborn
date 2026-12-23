@@ -1,0 +1,27 @@
+client/src/main/java/org/apache/celeborn/client/ShuffleClientImpl.java
+  s_2a24ff39fd43c6::t_c773c7039ce156 1600,1633-1644,1711-1712
+common/src/main/java/org/apache/celeborn/common/write/InFlightRequestTracker.java
+  s_2a24ff39fd43c6::t_c773c7039ce156 28,232,236,239-240,242-246,260-262
+client/src/test/java/org/apache/celeborn/client/ShuffleClientSuiteJ.java
+  s_2a24ff39fd43c6::t_c773c7039ce156 603-661
+  s_2a24ff39fd43c6::t_b04c6bb9608793 602
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3021c228635a2eda47ddae722c27322e06f63309",
+  "prompts": {},
+  "sessions": {
+    "s_2a24ff39fd43c6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a236d5-9f35-7020-be16-f5a060b07a10",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "TheodoreLx <1548069580@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c773c7039ce156": 14
+  }
+}
